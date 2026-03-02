@@ -6,7 +6,7 @@ pipeline{
     stages{
         stage('Checkout'){
             steps{
-                git url: '',
+                git url: 'https://github.com/Naresh1770/s3-static-cicd.git',
                     branch: 'main'
             }
         }
